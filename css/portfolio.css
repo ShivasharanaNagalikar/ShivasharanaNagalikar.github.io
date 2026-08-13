@@ -1,0 +1,18 @@
+﻿@import url("navbar.css");
+
+/* Portfolio overrides left here (non-hero/about specific)
+   Hero and About styles have been moved to hero.css and about.css
+   to keep app.css smaller and more maintainable. */
+
+/* Ensure section separators and small decorative lines are visible */
+.nav-link::after { background: #3b82f6 !important; }
+
+/* Skills (kept in portfolio.css) */
+.skill-card { padding:22px; border-radius:12px; background:#fff; color:#0f172a; }
+.skill-tag { display:inline-block; margin:6px 10px 6px 0; padding:8px 12px; background:#f1f5f9; color:#0f172a; border-radius:999px; font-weight:600; }
+
+@media (max-width: 900px) {
+    .navbar-container { padding: 0 24px; }
+}
+
+

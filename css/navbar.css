@@ -1,0 +1,78 @@
+﻿/* =========================================================
+   Portfolio Navbar
+   ========================================================= */
+
+.portfolio-navbar {
+    background: #061426 !important;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.navbar-container {
+    padding: 0 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    background: #1264e8;
+    color: white;
+    font-weight: 700;
+}
+
+.brand-name {
+    margin-left: 14px;
+    color: #f8fafc;
+    font-weight: 600;
+}
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    font-weight: 500;
+    min-width: auto;
+    padding: 8px 14px;
+}
+
+    .nav-link:hover {
+        color: #3b82f6 !important;
+    }
+
+
+/* =========================================================
+   Responsive Navbar
+   ========================================================= */
+
+@media (max-width: 960px) {
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .navbar-container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .brand {
+        width: 44px;
+        height: 44px;
+    }
+
+    .brand-name {
+        font-size: 1rem;
+        margin-left: 10px;
+    }
+}

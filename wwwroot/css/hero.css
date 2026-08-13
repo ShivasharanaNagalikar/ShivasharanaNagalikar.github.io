@@ -1,0 +1,59 @@
+﻿/* Hero section styles moved here from app.css/portfolio.css */
+
+.hero-section {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 55px 0;
+    background:
+        radial-gradient(circle at 80% 50%, rgba(18,100,232,0.14), transparent 35%),
+        #061426;
+    color: #ffffff;
+}
+
+.hero-intro { display:block; margin-bottom:8px; color:#cbd5e1 !important; font-size:1.15rem !important; font-weight:500 !important; }
+.hero-name { display:block; margin:0; color:#f8fafc !important; font-size:clamp(2.6rem,3.5vw,3.7rem) !important; font-weight:700 !important; line-height:1.05 !important; letter-spacing:-1.2px; }
+.hero-name-accent { color:#3b82f6 !important; }
+.hero-title { display:block; margin-top:14px; color:#f8fafc !important; font-size:1.55rem !important; font-weight:600 !important; }
+.hero-technologies { display:block; margin-top:8px; color:#94a3b8 !important; font-size:1rem !important; font-weight:500 !important; }
+.hero-description { display:block; max-width:640px; margin-top:18px; color:#cbd5e1 !important; font-size:1rem !important; line-height:1.7 !important; }
+.hero-buttons { display:flex; align-items:center; gap:14px; margin-top:25px; }
+
+.profile-container { display:flex; justify-content:center; align-items:center; padding:20px; }
+
+.profile-image {
+    width: 320px;
+    height: 325px;
+    border-radius: 50%;
+    border: 3px solid #3b82f6;
+    object-fit: cover;
+    /*
+       Keeps the upper portion of the image visible
+       so the head does not get cropped.
+    */
+    object-position: center top;
+    box-shadow: 0 0 35px rgba(59, 130, 246, 0.18);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.profile-image:hover { transform: translateY(-5px); box-shadow: 0 15px 45px rgba(18,100,232,0.30); }
+
+/* Responsive */
+@media (max-width: 960px) {
+    .hero-section { min-height:auto; padding:70px 20px; text-align:center; }
+    .hero-buttons { justify-content:center; }
+    .profile-container { margin-top:30px; }
+    .profile-image { width:260px; height:260px; }
+}
+
+@media (max-width: 600px) {
+    .hero-section { padding:50px 16px; }
+    .hero-intro { font-size:1.05rem !important; }
+    .hero-name { font-size:2.6rem !important; }
+    .hero-title { margin-top:12px; font-size:1.35rem !important; }
+    .hero-technologies { font-size:0.9rem !important; line-height:1.8; }
+    .hero-description { font-size:0.95rem !important; line-height:1.65 !important; }
+    .hero-buttons { flex-direction:column; gap:10px; }
+    .profile-container { margin-top:25px; padding:10px; }
+    .profile-image { width:230px; height:230px; }
+}
+

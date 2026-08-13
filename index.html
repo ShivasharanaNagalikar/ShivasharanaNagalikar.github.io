@@ -2,167 +2,60 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShivasharanaPortfolio</title>
+    <base href="/" />
+    <link href="_framework/dotnet.l4cwug9frj.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-m4x54o7S/afbHj4Ae8jZHodw3Nrikzl06XuRr8fLzkk=" />
+    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/portfolio.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link href="ShivasharanaPortfolio.styles.css" rel="stylesheet" />
+    <script type="importmap">{
+  "imports": {
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.l4cwug9frj.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.soli2tluij.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.web2r9gqbh.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/dotnet.js": "sha256-m4x54o7S/afbHj4Ae8jZHodw3Nrikzl06XuRr8fLzkk=",
+    "./_framework/dotnet.l4cwug9frj.js": "sha256-m4x54o7S/afbHj4Ae8jZHodw3Nrikzl06XuRr8fLzkk=",
+    "./_framework/dotnet.native.js": "sha256-TOSqY1b9vsdKZIcajDhve68SxAMowD6ImZXeApYkPNU=",
+    "./_framework/dotnet.native.soli2tluij.js": "sha256-TOSqY1b9vsdKZIcajDhve68SxAMowD6ImZXeApYkPNU=",
+    "./_framework/dotnet.runtime.js": "sha256-SOUHEQ3FhDAibBSR2u90NWZpoBjPuWRmH0BAATUlhJU=",
+    "./_framework/dotnet.runtime.web2r9gqbh.js": "sha256-SOUHEQ3FhDAibBSR2u90NWZpoBjPuWRmH0BAATUlhJU="
+  }
+}</script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet" />
 
-    <title>Shivasharana Nagalikar | Software Engineer</title>
-
-    <link rel="stylesheet" href="style.css">
+    <link href="_content/MudBlazor/MudBlazor.min.css"
+          rel="stylesheet" />
 </head>
 
 <body>
+    <div id="app">
+        <svg class="loading-progress">
+            <circle r="40%" cx="50%" cy="50%" />
+            <circle r="40%" cx="50%" cy="50%" />
+        </svg>
+        <div class="loading-progress-text"></div>
+    </div>
 
-    <header>
-        <nav>
-            <h2>Shivasharana Nagalikar</h2>
-
-            <div>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
-
-
-    <section class="hero">
-
-        <div>
-
-            <h1>Hi, I'm Shivasharana</h1>
-
-            <h2>Software Engineer</h2>
-
-            <p>
-                C++ Developer | C# | .NET | Blazor
-            </p>
-
-            <p>
-                Software engineer focused on building reliable
-                and scalable software solutions.
-            </p>
-
-            <a class="button" href="#projects">
-                View My Projects
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <section id="about">
-
-        <h2>About Me</h2>
-
-        <p>
-            I am a Software Engineer with 5+ years of experience
-            in software development, primarily working with C++
-            and .NET technologies.
-        </p>
-
-        <p>
-            I am currently expanding my expertise in C#,
-            ASP.NET Core, Web API, Blazor and modern
-            software architecture.
-        </p>
-
-    </section>
-
-
-    <section id="skills">
-
-        <h2>Technical Skills</h2>
-
-        <div class="skills">
-
-            <div>C++</div>
-            <div>C#</div>
-            <div>.NET</div>
-            <div>ASP.NET Core</div>
-            <div>Web API</div>
-            <div>Blazor</div>
-            <div>SQL</div>
-            <div>Microservices</div>
-            <div>gRPC</div>
-            <div>Git</div>
-
-        </div>
-
-    </section>
-
-
-    <section id="experience">
-
-        <h2>Experience</h2>
-
-        <div class="card">
-
-            <h3>Software Engineer</h3>
-
-            <p>
-                Working on enterprise software applications,
-                APIs and modern web technologies.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <section id="projects">
-
-        <h2>Projects</h2>
-
-        <div class="card">
-
-            <h3>C++ Projects</h3>
-
-            <p>
-                C++ applications, multithreading,
-                STL and software engineering projects.
-            </p>
-
-        </div>
-
-        <div class="card">
-
-            <h3>.NET Projects</h3>
-
-            <p>
-                ASP.NET Core Web APIs, C#, Blazor
-                and enterprise application projects.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <section id="contact">
-
-        <h2>Contact</h2>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/ShivasharanaNagalikar">
-                GitHub Profile
-            </a>
-        </p>
-
-    </section>
-
-
-    <footer>
-
-        <p>
-            © 2026 Shivasharana Nagalikar
-        </p>
-
-    </footer>
-
+    <div id="blazor-error-ui">
+        An unhandled error has occurred.
+        <a href="." class="reload">Reload</a>
+        <span class="dismiss">🗙</span>
+    </div>
+    <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
+    <script src="_content/MudBlazor/MudBlazor.min.js"></script>
 </body>
 
 </html>

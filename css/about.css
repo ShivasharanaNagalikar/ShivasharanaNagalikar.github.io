@@ -1,0 +1,142 @@
+﻿/* =========================================================
+   About Section
+   ========================================================= */
+
+.about-section {
+    padding: 100px 0;
+    background: #061426;
+    color: #f8fafc;
+}
+
+
+/* =========================================================
+   Section Header
+   ========================================================= */
+
+.about-header {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-label {
+    color: #3b82f6;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    margin-top: 8px;
+    color: #f8fafc;
+    font-weight: 700;
+}
+
+.section-divider {
+    width: 70px;
+    height: 4px;
+    margin: 18px auto 0;
+    border-radius: 10px;
+    background: #3b82f6;
+}
+
+
+/* =========================================================
+   Content
+   ========================================================= */
+
+.about-content {
+    align-items: center;
+}
+
+.about-description {
+    max-width: 750px;
+}
+
+    .about-description .mud-typography {
+        margin-bottom: 20px;
+        color: #cbd5e1;
+        line-height: 1.8;
+        font-size: 1.05rem;
+    }
+
+
+/* =========================================================
+   About Cards
+   ========================================================= */
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.about-card {
+    min-height: 150px;
+    padding: 24px;
+    background: #0b2038;
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .about-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(59, 130, 246, 0.55);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+.about-card-icon {
+    color: #3b82f6;
+    margin-bottom: 18px;
+}
+
+.about-card .mud-typography {
+    color: #f8fafc;
+}
+
+    .about-card .mud-typography + .mud-typography {
+        color: #94a3b8;
+        margin-top: 4px;
+    }
+
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+
+@media (max-width: 960px) {
+
+    .about-section {
+        padding: 80px 20px;
+    }
+
+    .about-header {
+        margin-bottom: 45px;
+    }
+
+    .about-description {
+        max-width: none;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .about-section {
+        padding: 70px 16px;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 2rem !important;
+    }
+
+    .about-description .mud-typography {
+        font-size: 1rem;
+    }
+}
